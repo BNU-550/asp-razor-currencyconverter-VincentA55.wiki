@@ -49,11 +49,11 @@ _Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET 
 
 The Razor in Razor Pages refers to a templating engine that is server side that allows for the use of C# to generate data-driven markup. Both Razor pages and MVC Web Forms use this engine to generate its views.
 ASP.NET Core applications use a startup class to register services and configure the HTTP request and while Razor Pages are mapped with endpoint routing,
-the MVC uses controller routing. 
+the MVC uses controller routing.(Brind,M,2019) 
 One major difference between MCV Web Forms and Core Razor pages is in the name, Razor PAGES. Web Forms organize themselves into Views and Models, where the HTML code will be written in the View and the C#, or other supported languages, are put into the Model. The Model is then referenced from the View in order to execute its code. Razor Pages however create Pages which come prepacked with a "HTML side" and a "C# side" or markup file and a C# code file. The backside is referred to at the beginning of the file with its @page directive, giving the front side access to its features and functions. This is a much more compact method for programming because requests are sent straight to a page, where as with a MVC the request first goes through a controller which generates a model for a view to data bind.(Rob,J,2020) Traditional MVC controllers quickly become bloated as more “actions” are required, where as each Razor Page only controls its own requests allowing them to be smaller and more focused.
 Another reason for our use of Razor Pages is because simply, it is more intuitive. The idea of Razor Pages is much easier to visualise in your head, page-focused and a clear separation of markup and page model. A separation that is lacking in the Web Forms framework. 
 
 
 Rob,J _Comparing ASP.NET Core Razor Pages with MVC_ (https://espressocoder.com/2020/09/01/comparing-asp-net-core-razor-pages-with-mvc/)
-
+Brind,M _Razor Pages: the Natural Successor to Web Forms_ (https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms)
 
