@@ -47,4 +47,7 @@ and display results from searches or execute code.
 ## Question 5 (4 marks)
 _Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)_
 
-[INSERT ANSWER HERE]
+ASP.NET Core applications use a startup class to register services and configure the HTTP request and while Razor Pages are mapped with endpoint routing,
+the MVC uses controller routing. 
+One major difference between MCV Web Forms and Core Razor pages is in the name, Razor PAGES. Web Forms organize themselves into Views and Models, where the HTML code will be written in the View and the C#, or other supported languages, are put into the Model. The Model is then referenced from the View in order to execute its code. Razor Pages however create Pages which come prepacked with a "HTML side" and a "C# side". The backside is referred to at the beginning of the file with its @page directive, giving the front side access to its features and functions.  
+
