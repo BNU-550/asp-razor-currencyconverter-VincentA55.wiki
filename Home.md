@@ -54,6 +54,6 @@ One major difference between MCV Web Forms and Core Razor pages is in the name, 
 Another reason for our use of Razor Pages is because simply, it is more intuitive. The idea of Razor Pages is much easier to visualise in your head, page-focused and a clear separation of markup and page model. A separation that is lacking in the Web Forms framework. 
 
 
-Rob,J _Comparing ASP.NET Core Razor Pages with MVC_ (https://espressocoder.com/2020/09/01/comparing-asp-net-core-razor-pages-with-mvc/)
-Brind,M _Razor Pages: the Natural Successor to Web Forms_ (https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms)
+* Rob,J _Comparing ASP.NET Core Razor Pages with MVC_ (https://espressocoder.com/2020/09/01/comparing-asp-net-core-razor-pages-with-mvc/)
+* Brind,M _Razor Pages: the Natural Successor to Web Forms_ (https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms)
 
