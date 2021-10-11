@@ -11,8 +11,9 @@ is entered.
 
 *[INSERT A LINK TO YOUR GITHUB CODE HERE]*     
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME AND EMAIL ADDRESS]*
-
+![Email1](https://github.com/BNU-550/asp-razor-currencyconverter-VincentA55/blob/master/Images/Email1.png)
+![Email2](https://github.com/BNU-550/asp-razor-currencyconverter-VincentA55/blob/master/Images/Email2.png)
+![Email3](https://github.com/BNU-550/asp-razor-currencyconverter-VincentA55/blob/master/Images/Email3.png)
 
 ## Task 2 (4 marks)
 
