@@ -21,7 +21,14 @@ their enrolled course details on the one page/view
 
 ## Task 3 (4 marks) Overposting
 
-Explain what over posting is and how to protect against it.
+_Explain what over posting is and how to protect against it._
+
+Also known an Mass assignment, is an attack used on websites that includes model-binding to a request.
+A malicious user can edit properties that may not even be visible on the form.
+BindAttribute can be used to specify which properties we are allowing to be changed but it requires the every property 
+be specified.
+Another method to avoid being affected by these attacks is by using two different models. One that can be edited and one behind the scenes that holds the rest of the actual data for an entity. That way if one property is the target of an attempted change, the editable model may not even have that property and the attack fails. 
+
 
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
