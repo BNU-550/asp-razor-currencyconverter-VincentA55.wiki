@@ -169,7 +169,7 @@ It can auto-generate code which improves development time and reduces developmen
 
 ## Question 6 (6 marks)
 
-_Research the following concepts and explain in your own words what they are and how they differ from each other _
+_Research the following concepts and explain in your own words what they are and how they differ from each other_
 
 _- Database First_
 Allows you to create a model from an existing database
@@ -188,5 +188,6 @@ Generating models from the source code. The database is then designed around tha
 
 _Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?_
 
-Client Side
+Server side
+The code being run is stored on the device its being launched from
 
