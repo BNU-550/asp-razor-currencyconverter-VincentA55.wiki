@@ -122,27 +122,42 @@ Main Repository : https://github.com/VincentA55/ContosoUniversity
 
 Data : https://github.com/VincentA55/ContosoUniversity/tree/master/Data
 
-## Task 4 MVC Contoso (10 marks) //////////////////////////////UNFINISHED/////////////////////////////////////////////////////////////////////////////////
+## Task 4 MVC Contoso (10 marks) 
 
 Complete Step 1 of the ASP.NET Core MVC Contoso tutorial here:
 
 [ASP.NET Core 5.0 MVC Contoso Tutorial ](https://youtu.be/vPUGZELyy9c)
 
 Provide suitable evidence in the form of screenshots that you have:
+
+
 5. Successfully setup the ASP.NET core web app
+
+![](https://github.com/BNU-550/asp-mvc-contoso-VincentA55/blob/master/ContosoUniversity/Screenshots/mvcContoso1.PNG)
+
+
 6. Configured a model
+
+![](https://github.com/BNU-550/asp-mvc-contoso-VincentA55/blob/master/ContosoUniversity/Screenshots/mvcContoso2.PNG)
+
+
 7. Scaffolded the model 
+
+![](https://github.com/BNU-550/asp-mvc-contoso-VincentA55/blob/master/ContosoUniversity/Screenshots/mvcContoso3.PNG)
+
+
 8. Initialised a database and seeded the database 
 
-Use test data where the first five student names are people you know.
+![](https://github.com/BNU-550/asp-mvc-contoso-VincentA55/blob/master/ContosoUniversity/Screenshots/mvcContoso4.PNG)
 
-Screenshot your code and working UI where appropriate
+![](https://github.com/BNU-550/asp-mvc-contoso-VincentA55/blob/master/ContosoUniversity/Screenshots/mvcContoso5.PNG)
+
+
 
 Main Repository :https://github.com/BNU-550/asp-mvc-contoso-VincentA55
 
 
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
-//////////////////////////////////////////////////////////////////////////////////////////////////////
+
 
 ## Question 5 (1 mark)
 
