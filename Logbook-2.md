@@ -165,11 +165,12 @@ _Explain one benefit of using the Entity Framework (EF) approach instead of dire
 
 It can auto-generate code which improves development time and reduces development costs
 
-[INSERT ANSWER HERE]
+
 
 ## Question 6 (6 marks)
 
 _Research the following concepts and explain in your own words what they are and how they differ from each other _
+
 _- Database First_
 Allows you to create a model from an existing database
 
@@ -181,7 +182,7 @@ Generating models from the source code. The database is then designed around tha
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
-[INSERT ANSWER HERE]
+
 
 ## Question 7 (2 mark): 
 
