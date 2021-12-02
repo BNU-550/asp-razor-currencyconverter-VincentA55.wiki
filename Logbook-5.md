@@ -56,6 +56,8 @@ Complex data model:
 -	Update existing entities and create all new entities specified in tutorial
 
 ![](https://github.com/VincentA55/ContosoUniversity/blob/master/Images/razorContoso16.PNG)
+![](https://github.com/VincentA55/ContosoUniversity/blob/master/Images/razorContoso18.PNG)
+
 
 
 
