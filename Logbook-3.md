@@ -11,13 +11,19 @@ Designed for use with data driven websites
 
 ## Task 2 (8 marks) – Showing Related Data
 
-[Part 2, Razor Pages Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/crud?view=aspnetcore-5.0#overposting)     
+[Part 2, Razor Pages Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/crud?view=aspnetcore-5.0#overposting) 
+    
 [Part 2, MVC Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/crud?view=aspnetcore-5.0)
 
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOT HERE]
+Razor 
+![](https://github.com/VincentA55/ContosoUniversity/blob/master/Images/razorContoso6.PNG)
+https://github.com/VincentA55/ContosoUniversity
+
+
+
 
 ## Task 3 (4 marks) Overposting
 
