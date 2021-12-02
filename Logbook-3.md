@@ -18,9 +18,12 @@ Designed for use with data driven websites
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
 
+
 Razor 
 ![](https://github.com/VincentA55/ContosoUniversity/blob/master/Images/razorContoso6.PNG)
 https://github.com/VincentA55/ContosoUniversity
+
+
 
 
 MVC 
