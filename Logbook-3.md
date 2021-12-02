@@ -23,6 +23,10 @@ Razor
 https://github.com/VincentA55/ContosoUniversity
 
 
+MVC 
+![](https://github.com/BNU-550/asp-mvc-contoso-VincentA55/blob/master/ContosoUniversity/Screenshots/mvcContoso6.PNG)
+https://github.com/BNU-550/asp-mvc-contoso-VincentA55/tree/master
+
 
 
 ## Task 3 (4 marks) Overposting
