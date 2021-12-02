@@ -53,8 +53,25 @@ Complete all the steps outlined on the ASP.NET Contoso tutorial third step here:
 Provide evidence for the following in the form of screenshots:
 
 -	Sorting students
+
+![](https://github.com/VincentA55/ContosoUniversity/blob/master/Images/razorContoso7.PNG)
+
+
+
 -	Searching or filtering students
+
+![](https://github.com/VincentA55/ContosoUniversity/blob/master/Images/razorContoso8.PNG)
+
+
+
 -	Paging the student results
+
+![](https://github.com/VincentA55/ContosoUniversity/blob/master/Images/razorContoso9.PNG)
+
+
 -	Student statistics page
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
+![](https://github.com/VincentA55/ContosoUniversity/blob/master/Images/razorContoso10.PNG)
+
+
+https://github.com/VincentA55/ContosoUniversity
