@@ -1,4 +1,4 @@
-# Vincent A CO550 logbook
+# Vincent A. CO550 logbook
 
 [Logbook 1](https://github.com/BNU-550/asp-razor-currencyconverter-VincentA55/wiki/Logbook-1)
 
