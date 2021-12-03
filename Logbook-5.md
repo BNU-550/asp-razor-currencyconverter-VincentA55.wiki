@@ -64,5 +64,5 @@ Complex data model:
 -	Seed the database with new data, create a new migration and apply it using the “Drop and Re-create database” approach
 
 ![](https://github.com/VincentA55/ContosoUniversity/blob/master/Images/razorContoso17.PNG)
-
-
+![](https://github.com/VincentA55/ContosoUniversity/blob/master/Images/razorContoso19.PNG)
+![](https://github.com/VincentA55/ContosoUniversity/blob/master/Images/razorContoso20.PNG)
